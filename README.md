@@ -2,11 +2,11 @@
 
 ![MLB Advanced SQL Analytics](assets/mlb-lahman-sql-analytics.png)
 
-Advanced SQL analysis of the Lahman Baseball Database (1871-2025) — school pipelines, team payroll, and player careers across 150+ years of MLB history, built with window functions, CTEs, and pivoting in PostgreSQL.
+Advanced SQL analysis of the Lahman Baseball Database (1871-2025) school pipelines, team payroll, and player careers across 150+ years of MLB history, built with window functions, CTEs, and pivoting in PostgreSQL.
 
 ## Overview
 
-This project analyzes the [Lahman Baseball Database](https://sabr.org/lahman-database/) — a comprehensive historical MLB dataset maintained by SABR — to answer 12 questions across four areas:
+This project analyzes the [Lahman Baseball Database](https://sabr.org/lahman-database/) a comprehensive historical MLB dataset maintained by SABR to answer 12 questions across four areas:
 
 1. **School Analysis** — which colleges produce the most MLB players, and how that's changed by decade
 2. **Salary Analysis** — team payroll trends, cumulative spending, and the top-spending franchises
@@ -45,7 +45,7 @@ mlb-lahman-sql-analytics/
 ## Data notes
 
 - `People` is current through the 2025 season.
-- `Salaries`, `Schools`, and `CollegePlaying` are capped at 2016, 2014, and 2014 respectively — a known limitation of the source data itself (SABR hasn't updated these three tables since those years), not a gap in this analysis.
+- `Salaries`, `Schools`, and `CollegePlaying` are capped at 2016, 2014, and 2014 respectively a known limitation of the source data itself (SABR hasn't updated these three tables since those years), not a gap in this analysis.
 
 ## Key findings
 
